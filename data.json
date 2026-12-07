@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T15:10",
+ "maj": "2026-12-07T19:59",
  "source": "Boursorama",
  "supports": [
   {
@@ -20,8 +20,8 @@
    "isin": "FR001400LB16",
    "url": "https://www.boursorama.com/bourse/opcvm/cours/0P0001S01P/",
    "name": "Cours Aleph Monde R",
-   "p1": 12.55,
-   "p3": -46.79,
+   "p1": 11.71,
+   "p3": 48.96,
    "p5": -59.29,
    "fees": 1.95,
    "sri": 7,
@@ -89,14 +89,14 @@
    "isin": "FR0010143545",
    "url": "https://www.boursorama.com/bourse/opcvm/cours/MP-802666/",
    "name": "Cours HSBC Actions Patrimoine AC",
-   "p1": 7.47,
-   "p3": 31.22,
-   "p5": 29.96,
+   "p1": 8.57,
+   "p3": 25.78,
+   "p5": 37.75,
    "fees": 1.55,
    "sri": 7,
    "manager": "HSBC",
    "category": "s Palmarès",
-   "ok": false,
+   "ok": true,
    "erreur": "HTTP Error 429: Too Many Requests"
   }
  ]
