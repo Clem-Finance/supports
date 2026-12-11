@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T23:16",
+ "maj": "2026-12-11T23:48",
  "source": "Boursorama",
  "supports": [
   {
@@ -27,7 +27,7 @@
    "sri": 7,
    "manager": "Flornoy",
    "category": "s Palmarès",
-   "ok": false,
+   "ok": true,
    "erreur": "<urlopen error [Errno 104] Connection reset by peer>"
   },
   {
