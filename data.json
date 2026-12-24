@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T14:08",
+ "maj": "2026-12-24T14:10",
  "source": "Boursorama",
  "supports": [
   {
@@ -97,8 +97,8 @@
    "sri": 7,
    "manager": "HSBC",
    "category": "s Palmarès",
-   "ok": true,
-   "erreur": "<urlopen error [Errno 104] Connection reset by peer>"
+   "ok": false,
+   "erreur": "HTTP Error 429: Too Many Requests"
   }
  ]
 }
